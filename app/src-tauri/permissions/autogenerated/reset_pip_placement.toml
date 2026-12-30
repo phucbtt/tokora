@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reset-pip-placement"
+description = "Enables the reset_pip_placement command without any pre-configured scope."
+commands.allow = ["reset_pip_placement"]
+
+[[permission]]
+identifier = "deny-reset-pip-placement"
+description = "Denies the reset_pip_placement command without any pre-configured scope."
+commands.deny = ["reset_pip_placement"]

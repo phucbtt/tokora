@@ -1,0 +1,14 @@
+{
+  "identifier": "settings",
+  "description": "Trusted local settings page only.",
+  "local": true,
+  "webviews": ["settings"],
+  "permissions": [
+    "allow-get-settings",
+    "allow-save-settings",
+    "allow-reset-pip-placement",
+    "allow-set-sleep-timer",
+    "allow-get-sleep-timer",
+    "core:window:allow-set-title"
+  ]
+}

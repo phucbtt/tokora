@@ -1,0 +1,9 @@
+node_modules/
+dist/
+target/
+app/src-tauri/gen/
+.claude/
+.env
+*.log
+# Internal records, kept on this machine only
+docs/

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOKORA M0 — Settings</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./settings.css" />
+  </head>
+  <body class="settings">
+    <main>
+      <h1 data-i18n="title"></h1>
+      <p id="status" role="status"></p>
+
+      <section>
+        <h2 id="language-title" data-i18n="language"></h2>
+        <select id="language" aria-labelledby="language-title">
+          <option value="system" data-i18n="system"></option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="en">English</option>
+        </select>
+      </section>
+
+      <section>
+        <h2 data-i18n="shortcuts"></h2>
+        <p class="hint" data-i18n="shortcutsHint"></p>
+        <div id="shortcuts"></div>
+      </section>
+
+      <section>
+        <h2>Picture-in-Picture</h2>
+        <label><input type="checkbox" id="pipWheel" /> <span data-i18n="pipWheel"></span></label>
+        <label><input type="checkbox" id="pipHotkeys" /> <span data-i18n="pipHotkeys"></span></label>
+        <button class="action" id="resetPip" data-i18n="resetPip"></button>
+      </section>
+
+      <section>
+        <h2 data-i18n="watching"></h2>
+        <label><input type="checkbox" id="autoNext" /> <span data-i18n="autoNext"></span></label>
+        <label for="sleep" data-i18n="sleep"></label>
+        <select id="sleep">
+          <option value="0" data-i18n="sleepOff"></option>
+          <option value="15" data-i18n="sleep15"></option>
+          <option value="30" data-i18n="sleep30"></option>
+          <option value="60" data-i18n="sleep60"></option>
+        </select>
+        <p class="hint" id="sleepLeft"></p>
+      </section>
+
+      <section>
+        <h2 data-i18n="tray"></h2>
+        <label><input type="checkbox" id="closeToTray" /> <span data-i18n="closeToTray"></span></label>
+        <p class="hint" data-i18n="trayHint"></p>
+      </section>
+
+      <section>
+        <h2 data-i18n="minimize"></h2>
+        <label><input type="radio" name="onMinimize" value="pause" /> <span data-i18n="pause"></span></label>
+        <label><input type="radio" name="onMinimize" value="play" /> <span data-i18n="play"></span></label>
+        <p class="hint" data-i18n="minimizeHint"></p>
+      </section>
+
+      <button class="action" id="defaults" data-i18n="defaults"></button>
+    </main>
+    <script type="module" src="./settings.ts"></script>
+  </body>
+</html>

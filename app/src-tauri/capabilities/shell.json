@@ -1,0 +1,15 @@
+{
+  "identifier": "shell",
+  "description": "Trusted local shell only. The remote TikTok webview gets nothing.",
+  "local": true,
+  "webviews": ["shell"],
+  "permissions": [
+    "allow-ping",
+    "allow-navigate",
+    "allow-toggle-pip",
+    "allow-set-mode",
+    "allow-toggle-fullscreen",
+    "allow-open-settings",
+    "allow-get-settings"
+  ]
+}

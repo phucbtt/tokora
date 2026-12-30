@@ -1,0 +1,26 @@
+{
+  "name": "tokora-m0",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "tauri": "tauri",
+    "app": "tauri dev",
+    "test:ipc": "node tests/ipc-isolation.mjs",
+    "test:minimize": "node tests/minimize.mjs",
+    "test:pip": "node tests/pip.mjs",
+    "test:settings": "node tests/settings.mjs",
+    "test:extras": "node tests/extras.mjs",
+    "test:narrow": "node --test tests/narrow.test.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.13.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}
